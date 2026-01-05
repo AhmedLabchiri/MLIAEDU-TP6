@@ -1,0 +1,53 @@
+### Test Student Management API
+
+### 1. Get welcome page
+GET http://localhost:8080/
+
+### 2. Get API info
+GET http://localhost:8080/students
+
+### 3. Create a student - Ahmed Labchiri
+POST http://localhost:8080/students/save
+Content-Type: application/json
+
+{
+  "nom": "Labchiri",
+  "prenom": "Ahmed",
+  "dateNaissance": "2000-05-15"
+}
+
+### 4. Create another student - John Doe
+POST http://localhost:8080/students/save
+Content-Type: application/json
+
+{
+  "nom": "Doe",
+  "prenom": "John",
+  "dateNaissance": "1999-12-25"
+}
+
+### 5. Create a student - Jane Smith
+POST http://localhost:8080/students/save
+Content-Type: application/json
+
+{
+  "nom": "Smith",
+  "prenom": "Jane",
+  "dateNaissance": "2001-03-10"
+}
+
+### 6. Get all students
+GET http://localhost:8080/students/all
+
+### 7. Count students
+GET http://localhost:8080/students/count
+
+### 8. Get students grouped by birth year
+GET http://localhost:8080/students/byYear
+
+### 9. Delete student with ID 1
+DELETE http://localhost:8080/students/delete/1
+
+### 10. Verify deletion - Get all students again
+GET http://localhost:8080/students/all
+
